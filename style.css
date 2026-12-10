@@ -1,0 +1,53 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    background-color: #79ae62;
+    font-family: Arial, sans-serif;
+}
+
+/* 게임 제목 */
+h1 {
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+
+    color: white;
+    font-size: 25px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+/* 게임 화면 */
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    border: none;
+}
+
+/* 안내 문구 */
+p {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+
+    color: white;
+    font-size: 15px;
+    white-space: nowrap;
+}
